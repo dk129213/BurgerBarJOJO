@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- Burger bun top -->
+  <path d="M20 58 C20 34 40 20 60 20 C80 20 100 34 100 58 Z" fill="#D4720A" opacity="0.9"/>
+  <!-- Sesame seeds -->
+  <ellipse cx="45" cy="36" rx="3" ry="4" fill="#F0EDE8" opacity="0.6" transform="rotate(-15 45 36)"/>
+  <ellipse cx="62" cy="30" rx="3" ry="4" fill="#F0EDE8" opacity="0.6" transform="rotate(10 62 30)"/>
+  <ellipse cx="78" cy="38" rx="3" ry="4" fill="#F0EDE8" opacity="0.6" transform="rotate(-5 78 38)"/>
+  <!-- Lettuce -->
+  <path d="M16 62 C25 55 35 65 45 57 C55 49 65 63 75 55 C85 47 95 60 104 62" stroke="#4a7c3f" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- Patty -->
+  <rect x="18" y="64" width="84" height="14" rx="4" fill="#5c3a1e"/>
+  <!-- Cheese drip -->
+  <path d="M18 64 L18 68 C18 72 24 74 24 68 L24 64 M50 64 L50 70 C50 76 56 76 56 70 L56 64 M82 64 L82 69 C82 74 88 74 88 69 L88 64" fill="#f0c040" opacity="0.85"/>
+  <!-- Bun bottom -->
+  <rect x="20" y="80" width="80" height="16" rx="4" fill="#D4720A" opacity="0.8"/>
+  <!-- Text -->
+  <text x="60" y="112" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="14" fill="#F0EDE8" letter-spacing="4">JOJO</text>
+</svg>
